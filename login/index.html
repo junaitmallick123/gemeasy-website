@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#081b51">
+  <meta name="description" content="Open the GemEasy Tender Intelligence demo workspace.">
+  <title>Log in | GemEasy Tender Intelligence</title>
+  <link rel="icon" href="/assets/gemeasy-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme:light; --navy:#102149; --blue:#2349b6; --muted:#52617c; --border:#d8e3f4 }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; display:grid; grid-template-rows:auto 1fr; background:#edf3fc; color:var(--navy); font:1rem/1.55 "DM Sans",system-ui,sans-serif }
+    h1,h2,p { margin:0 }
+    h1,h2,.brand { font-family:Manrope,system-ui,sans-serif }
+    a { color:inherit }
+    :focus-visible { outline:3px solid #4b73e3; outline-offset:4px }
+    .site-header { background:#fff; border-bottom:1px solid var(--border) }
+    .site-header div { margin:auto; width:min(1080px,calc(100% - 36px)); min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:12px }
+    .brand { display:inline-flex; align-items:center; gap:9px; font-size:1.22rem; font-weight:800; letter-spacing:-.035em; text-decoration:none }
+    .brand img { width:30px; height:30px; object-fit:contain }
+    .home-link { text-decoration:none; font-size:.9rem; font-weight:700; color:var(--blue) }
+    .home-link:hover,.preview:hover { text-decoration:underline }
+    main { display:grid; place-items:center; padding:32px 18px }
+    .layout { width:min(940px,100%); display:grid; grid-template-columns:1fr 1fr; background:#fff; border:1px solid var(--border); border-radius:23px; box-shadow:0 24px 65px #172c631b; overflow:hidden }
+    .product { min-height:374px; padding:clamp(24px,5vw,58px); color:white; background:radial-gradient(ellipse at 92% 95%,#2a54a7,transparent 57%),linear-gradient(132deg,#0b183e,#142b65); display:flex; flex-direction:column; justify-content:center }
+    .product h1 { font-size:clamp(2rem,4.7vw,3.6rem); letter-spacing:-.065em; line-height:1.06; margin:13px 0 16px }
+    .product p { max-width:32ch; color:#deebff }
+    .eyebrow { color:#a8f6d4; text-transform:uppercase; letter-spacing:.11em; font-size:.79rem; font-weight:800 }
+    .entry { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(24px,5vw,54px); gap:15px }
+    .entry h2 { font-size:clamp(1.6rem,4vw,2.2rem); letter-spacing:-.05em; line-height:1.14 }
+    .entry p { color:var(--muted) }
+    .workspace { display:flex; align-items:center; gap:11px; width:100%; padding:11px; border:1px solid var(--border); border-radius:11px; background:#f6f9ff }
+    .avatar { display:grid; place-items:center; width:40px; height:40px; border-radius:8px; color:#2547a6; background:#e2ebff; font-weight:800; flex:none }
+    .workspace strong,.workspace small { display:block }
+    .workspace small { color:var(--muted) }
+    button { min-height:47px; width:100%; background:var(--blue); color:white; border:0; border-radius:9px; cursor:pointer; font:700 1rem/1.3 "DM Sans",system-ui,sans-serif; padding:10px 16px }
+    button:hover { background:#183995 }
+    .preview { color:var(--blue); font-weight:700; font-size:.91rem; text-decoration:none }
+    .status:empty { display:none }
+    @media(max-width:640px) {
+      .layout { grid-template-columns:1fr; border-radius:16px }
+      .product { min-height:0 }
+      main { padding:20px 14px }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <a class="brand" href="/"><img src="/assets/gemeasy-touch-icon.png" width="30" height="30" alt="">GemEasy</a>
+      <a class="home-link" href="/">GemEasy website</a>
+    </div>
+  </header>
+  <main>
+    <div class="layout">
+      <section class="product" aria-labelledby="product-title">
+        <span class="eyebrow">Product preview</span>
+        <h1 id="product-title">Tender Intelligence</h1>
+        <p>Find government tenders, review bid requirements and track opportunities in one workspace.</p>
+      </section>
+      <section class="entry" aria-labelledby="login-title">
+        <h2 id="login-title">Log in to the dashboard</h2>
+        <p>Use the sample workspace to explore the dashboard. No email or password is needed.</p>
+        <div class="workspace"><span class="avatar" aria-hidden="true">GE</span><div><strong>GemEasy demo workspace</strong><small>Sample manufacturer</small></div></div>
+        <button type="button" id="demo-login">Continue to demo dashboard</button>
+        <p class="status" id="login-status" role="status"></p>
+        <a class="preview" href="/tender-intelligence/">View the public product preview</a>
+      </section>
+    </div>
+  </main>
+  <script>
+    const sessionKey = "gemeasy-demo-session-v1";
+    document.getElementById("demo-login").addEventListener("click", () => {
+      try {
+        sessionStorage.setItem(sessionKey, "sample-manufacturer");
+      } catch {
+        document.getElementById("login-status").textContent = "Your browser blocked demo session storage. You can still open the public preview below.";
+        return;
+      }
+      window.location.assign("/tender-intelligence/#dashboard");
+    });
+  </script>
+</body>
+</html>
