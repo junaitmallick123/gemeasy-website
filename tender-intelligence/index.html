@@ -22,6 +22,39 @@
 @media(max-width:670px){.wrap{width:calc(100% - 28px)}.top .wrap{height:58px}.hero .wrap{min-height:0;padding:34px 0 40px}.hero h1{max-width:420px}.hero p{font-size:1rem}.orbit{display:none}.workspace{padding-top:20px}.workspace-bar h2{font-size:1.2rem}.shell{grid-template-columns:minmax(0,1fr);border-radius:13px}.side{display:flex;flex-direction:row;overflow-x:auto;padding:8px;gap:5px}.side .eyebrow,.side-note,.navbtn span{display:none}.navbtn{font-size:.84rem;padding:7px 10px}.main{padding:12px}.view-head h3{font-size:1.21rem}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:9px 11px}.tender-card{grid-template-columns:1fr}.panel{padding:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .account{display:flex;align-items:center;gap:9px}.account .quiet{min-height:34px;padding:5px 10px;font-size:.88rem}
+
+body{background:radial-gradient(ellipse at 92% 34%,#d7e7ff,transparent 44%),radial-gradient(ellipse at 6% 80%,#d9f3ef,transparent 35%),var(--paper)}
+.top{position:sticky;top:0;z-index:3;background:#f7fbffe8;backdrop-filter:blur(18px) saturate(145%)}
+.workspace{scroll-margin-top:85px}
+.hero .wrap{min-height:278px;padding-block:31px 38px}
+.hero h1{font-size:clamp(2.65rem,5.3vw,4.3rem)}
+.shell{background:#f7fbffbb;border-color:#fff;box-shadow:0 18px 50px #172e6817;backdrop-filter:blur(18px) saturate(140%)}
+.main{background:#f6f9ff8c}
+.analyst-layout{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(230px,1fr);gap:15px;align-items:start}
+.chat-panel,.eligibility-panel{border:1px solid #cddbf1;border-radius:17px;background:linear-gradient(145deg,#fffefc,#eaf3ffb8);box-shadow:inset 0 1px #fff,0 10px 32px #22437a0e}
+.chat-panel{min-width:0;overflow:hidden;display:grid;grid-template-rows:auto minmax(320px,1fr) auto}
+.chat-top{display:flex;align-items:center;gap:11px;padding:14px 16px;border-bottom:1px solid #d8e5f7;background:#f6faffac}
+.chat-top>div{min-width:0}
+.chat-top label{display:block;font-size:.8rem;font-weight:800;color:var(--muted)}
+.chat-top select{display:block;max-width:100%;margin-top:4px;font-size:.91rem;background:#fff}
+.chat-icon{display:grid;place-items:center;min-width:43px;height:43px;border-radius:13px;color:#fff;font-size:1.33rem;background:linear-gradient(145deg,#3264d9,#173884);box-shadow:0 6px 17px #315fd146}
+.chat-scroll{display:flex;flex-direction:column;min-height:320px;max-height:410px;overflow:auto;padding:18px;overscroll-behavior:contain}
+.chat-intro{margin:auto;text-align:center;max-width:34ch;padding:24px 8px;color:var(--muted)}
+.chat-intro strong{display:block;color:#162a59;font:800 clamp(1.2rem,2.7vw,1.65rem)/1.25 Manrope,sans-serif;letter-spacing:-.03em;margin-bottom:8px}
+.chat-messages:empty{display:none}
+.chat-messages{display:flex;flex-direction:column;gap:12px}
+.message{max-width:88%;overflow-wrap:anywhere;border:1px solid #cddcf1;background:#fff;border-radius:13px 13px 13px 4px;padding:10px 13px}
+.message.user{align-self:flex-end;color:#fff;border-color:#224aa9;background:#224aa9;border-radius:13px 13px 4px 13px}
+.message strong{display:block;margin-bottom:2px;font-size:.81rem}
+.chat-bottom{display:grid;gap:8px;padding:12px 15px;border-top:1px solid #d7e4f6;background:#f8fbffd9}
+.chat-bottom .quick{margin:0}
+.chat-bottom .quick button{background:#eaf2ff;border-color:#d1e0f7;color:#214693}
+.chat-bottom .quick button:hover{background:#dae9ff}
+.chat-bottom .question{flex-wrap:nowrap}
+.chat-bottom .question input{min-width:0;width:100%}
+.chat-note{font-size:.8rem;color:var(--muted)}
+@media(max-width:980px){.analyst-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:670px){.hero .wrap{min-height:0}.workspace{scroll-margin-top:70px}.chat-panel{grid-template-rows:auto minmax(280px,1fr) auto}.chat-scroll{min-height:280px;max-height:365px;padding:12px}.chat-top,.chat-bottom{padding-inline:11px}.message{max-width:94%}}
 </style>
 </head>
 <body>
@@ -35,14 +68,14 @@
 <section class="workspace wrap" id="dashboard" aria-labelledby="workspace-title"><div class="workspace-bar"><h2 id="workspace-title">Tender workspace</h2><span class="demo">Sample data</span></div>
 <div class="shell">
 <nav class="side" aria-label="Tender workspace"><p class="eyebrow">Workspace</p>
-  <button type="button" class="navbtn" data-view="overview" aria-current="page"><span aria-hidden="true">◫</span> Overview</button>
+  <button type="button" class="navbtn" data-view="analyst" aria-current="page"><span aria-hidden="true">✦</span> AI Tender Analyst</button>
+  <button type="button" class="navbtn" data-view="overview"><span aria-hidden="true">◫</span> Overview</button>
   <button type="button" class="navbtn" data-view="discovery"><span aria-hidden="true">⌕</span> Find tenders</button>
-  <button type="button" class="navbtn" data-view="analyst"><span aria-hidden="true">✦</span> AI Tender Analyst</button>
   <button type="button" class="navbtn" data-view="pipeline"><span aria-hidden="true">▤</span> Bid pipeline</button>
   <p class="side-note">Demo company<br><strong>Sample manufacturer</strong></p>
 </nav>
 <div class="main">
-<section class="view" id="overview" aria-labelledby="overview-title"><div class="view-head"><div><h3 id="overview-title" tabindex="-1">Overview</h3><p class="muted">Sample opportunities for an Indian manufacturer.</p></div></div>
+<section class="view" id="overview" aria-labelledby="overview-title" hidden><div class="view-head"><div><h3 id="overview-title" tabindex="-1">Overview</h3><p class="muted">Sample opportunities for an Indian manufacturer.</p></div></div>
   <div class="metrics">
     <div class="metric"><small>Example tenders</small><strong id="metric-total">6</strong></div>
     <div class="metric"><small>Strong matches</small><strong id="metric-matches">3</strong></div>
@@ -59,10 +92,34 @@
   <p class="sr-only" id="search-status" role="status"></p><div class="stack" id="tender-list"></div>
 </section>
 
-<section class="view" id="analyst" aria-labelledby="analyst-title" hidden><div class="view-head"><div><h3 id="analyst-title" tabindex="-1">AI Tender Analyst</h3><p class="muted">Scripted responses from sample tender data.</p></div></div>
-  <div class="controls"><label for="analyst-tender" class="sr-only">Select a sample tender</label><select id="analyst-tender"></select></div>
-  <div class="two"><div class="panel"><h3>Eligibility & documents</h3><p class="muted" id="analysis-note"></p><div class="checks" id="checklist"></div><p class="muted" id="check-progress" aria-live="polite"></p></div>
-  <div class="panel"><h3>Ask about this tender</h3><p class="muted">Try eligibility, EMD, documents or deadline.</p><div class="transcript" id="answer" aria-live="polite">Select a question to see a sample response.</div><form class="question" id="ask"><input class="field" name="question" id="question" placeholder="What documents are needed?" aria-label="Tender question" required maxlength="160"><button class="primary" type="submit">Ask</button></form><div class="quick"><button type="button" class="quiet" data-question="What is the EMD?">EMD</button><button type="button" class="quiet" data-question="When does bidding close?">Deadline</button><button type="button" class="quiet" data-question="Am I eligible?">Eligibility</button></div></div></div>
+<section class="view" id="analyst" aria-labelledby="analyst-title">
+  <div class="view-head"><div><h3 id="analyst-title" tabindex="-1">AI Tender Analyst</h3><p class="muted">Ask about a tender before you decide to bid.</p></div></div>
+  <div class="analyst-layout">
+    <div class="chat-panel">
+      <div class="chat-top">
+        <span class="chat-icon" aria-hidden="true">✦</span>
+        <div><label for="analyst-tender">Sample tender</label><select class="field" id="analyst-tender"></select></div>
+      </div>
+      <div class="chat-scroll" id="chat-scroll">
+        <div class="chat-intro" id="chat-intro"><strong>What would you like to know?</strong><p>Check eligibility, find the deadline or see which documents you need.</p></div>
+        <div class="chat-messages" id="chat-messages" role="log" aria-label="Tender analyst conversation" aria-live="polite"></div>
+      </div>
+      <div class="chat-bottom">
+        <div class="quick" aria-label="Suggested questions">
+          <button type="button" class="quiet" data-question="Am I eligible?">Eligibility</button>
+          <button type="button" class="quiet" data-question="What is the EMD?">EMD</button>
+          <button type="button" class="quiet" data-question="When does bidding close?">Deadline</button>
+          <button type="button" class="quiet" data-question="What documents are required?">Documents</button>
+        </div>
+        <form class="question" id="ask">
+          <input class="field" name="question" id="question" placeholder="Ask about this tender…" aria-label="Tender question" required maxlength="160">
+          <button class="primary" type="submit">Send</button>
+        </form>
+        <p class="chat-note">Demo responses are based on sample tender data.</p>
+      </div>
+    </div>
+    <aside class="panel eligibility-panel"><h3>Eligibility checklist</h3><p class="muted" id="analysis-note"></p><div class="checks" id="checklist"></div><p class="muted" id="check-progress" aria-live="polite"></p></aside>
+  </div>
 </section>
 
 <section class="view" id="pipeline" aria-labelledby="pipeline-title" hidden><div class="view-head"><div><h3 id="pipeline-title" tabindex="-1">Bid pipeline</h3><p class="muted">Track saved opportunities and update each bid’s stage.</p></div><button type="button" class="secondary" data-view="discovery">Find tenders</button></div><div class="stack" id="pipeline-list"></div></section>
@@ -106,6 +163,7 @@ byId("dashboard-logout").addEventListener("click", () => {
 window.addEventListener("pageshow", renderSession);
 renderSession();
 let detailTender = tenders[0];
+const conversations = new Map();
 
 try {
   const stored = JSON.parse(localStorage.getItem(storageKey));
@@ -188,10 +246,36 @@ function renderAnalysis() {
   byId("analysis-note").textContent = "Review required · Verify " + tender.requirement.toLowerCase() + ".";
   byId("checklist").innerHTML = items.map((item, index) => '<label><input type="checkbox" data-check="' + index + '"' + (reviewed.includes(index) ? " checked" : "") + '><span>' + item + '</span></label>').join("");
   byId("check-progress").textContent = reviewed.length + " of " + items.length + " items reviewed.";
-  byId("answer").textContent = "Select a question to see a sample response.";
+  renderConversation(tender.id);
+}
+
+function appendMessage(log, author, message, isUser = false) {
+  const bubble = document.createElement("div");
+  bubble.className = isUser ? "message user" : "message";
+  const label = document.createElement("strong");
+  label.textContent = author;
+  const body = document.createElement("p");
+  body.textContent = message;
+  bubble.append(label, body);
+  log.append(bubble);
+}
+
+function renderConversation(tenderId) {
+  const log = byId("chat-messages");
+  const conversation = conversations.get(tenderId) ?? [];
+  log.replaceChildren();
+  byId("chat-intro").hidden = Boolean(conversation.length);
+  for (const turn of conversation) {
+    appendMessage(log, "You", turn.question, true);
+    appendMessage(log, "Tender Analyst", turn.reply);
+  }
+  const scroll = byId("chat-scroll");
+  scroll.scrollTop = scroll.scrollHeight;
 }
 
 function answerQuestion(question) {
+  question = question.trim();
+  if (!question) return;
   const tender = findTender(byId("analyst-tender").value);
   let reply = "This preview can answer sample questions about eligibility, EMD, required documents and the deadline.";
   if (/emd|deposit|exemption/i.test(question)) {
@@ -203,7 +287,15 @@ function answerQuestion(question) {
   } else if (/eligib|qualif|match|fit/i.test(question)) {
     reply = "The demo shows a " + tender.match + "% match. Review the " + tender.requirement.toLowerCase() + " before deciding whether to bid.";
   }
-  byId("answer").textContent = reply;
+  const conversation = conversations.get(tender.id) ?? [];
+  conversation.push({question, reply});
+  conversations.set(tender.id, conversation);
+  byId("chat-intro").hidden = true;
+  const log = byId("chat-messages");
+  appendMessage(log, "You", question, true);
+  appendMessage(log, "Tender Analyst", reply);
+  const scroll = byId("chat-scroll");
+  scroll.scrollTop = scroll.scrollHeight;
 }
 
 byId("top-matches").innerHTML = tenders.slice(0, 3).map(tender => '<button type="button" class="row" data-detail="' + tender.id + '"><span><strong>' + tender.title + '</strong><small>' + tender.portal + ' · ' + tender.state + ' · ' + tender.value + '</small></span><span class="pill good">' + tender.match + '% match</span></button>').join("");
