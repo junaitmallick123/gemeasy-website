@@ -21,10 +21,11 @@
 @media(max-width:940px){.orbit{right:-95px;opacity:.59}.shell{grid-template-columns:175px minmax(0,1fr)}.main{padding:17px}.two{grid-template-columns:1fr}.assistant-callout .cta{margin-top:4px}}
 @media(max-width:670px){.wrap{width:calc(100% - 28px)}.top .wrap{height:58px}.hero .wrap{min-height:0;padding:34px 0 40px}.hero h1{max-width:420px}.hero p{font-size:1rem}.orbit{display:none}.workspace{padding-top:20px}.workspace-bar h2{font-size:1.2rem}.shell{grid-template-columns:minmax(0,1fr);border-radius:13px}.side{display:flex;flex-direction:row;overflow-x:auto;padding:8px;gap:5px}.side .eyebrow,.side-note,.navbtn span{display:none}.navbtn{font-size:.84rem;padding:7px 10px}.main{padding:12px}.view-head h3{font-size:1.21rem}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:9px 11px}.tender-card{grid-template-columns:1fr}.panel{padding:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.account{display:flex;align-items:center;gap:9px}.account .quiet{min-height:34px;padding:5px 10px;font-size:.88rem}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a href="https://gemeasy.in/" class="brand"><img class="mark" src="https://gemeasy.in/assets/gemeasy-touch-icon.png" alt="" width="30" height="30"> GemEasy</a><a class="back" href="https://gemeasy.in/">GemEasy website</a></div></header>
+<header class="top"><div class="wrap"><a href="https://gemeasy.in/" class="brand"><img class="mark" src="https://gemeasy.in/assets/gemeasy-touch-icon.png" alt="" width="30" height="30"> GemEasy</a><div class="account"><a class="back" id="dashboard-login" href="/login/">Log in</a><span id="demo-account" class="demo" hidden>Demo session</span><button class="quiet" id="dashboard-logout" type="button" hidden>Log out</button></div></div></header>
 <main>
 <section class="hero" aria-labelledby="title"><div class="wrap">
   <div class="intro"><span class="kicker">Product preview</span><h1 id="title">GemEasy Tender Intelligence</h1><p>Find government tenders, review your eligibility and organise bid documents in one workspace.</p><a class="cta" href="#dashboard">Explore the dashboard</a></div>
@@ -83,10 +84,27 @@ const tenders = [
 const stages = ["Reviewing", "Preparing bid", "Ready for review"];
 const viewIds = ["overview", "discovery", "analyst", "pipeline"];
 const storageKey = "gemeasy-tender-preview-v1";
+const sessionKey = "gemeasy-demo-session-v1";
 const state = {saved: {"GE-101": "Preparing bid", "GE-102": "Reviewing"}, checks: {}};
 const byId = id => document.getElementById(id);
 const findTender = id => tenders.find(tender => tender.id === id);
 const dialog = byId("detail");
+
+function renderSession() {
+  let active = false;
+  try { active = sessionStorage.getItem(sessionKey) === "sample-manufacturer"; } catch {}
+  byId("dashboard-login").hidden = active;
+  byId("demo-account").hidden = !active;
+  byId("dashboard-logout").hidden = !active;
+}
+
+byId("dashboard-logout").addEventListener("click", () => {
+  try { sessionStorage.removeItem(sessionKey); } catch {}
+  renderSession();
+  window.location.assign("/login/");
+});
+window.addEventListener("pageshow", renderSession);
+renderSession();
 let detailTender = tenders[0];
 
 try {
