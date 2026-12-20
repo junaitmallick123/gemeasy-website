@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T05:11:03.672Z",
+  "updatedAt": "2026-12-20T12:27:59.594Z",
   "articles": [
+    {
+      "title": "Questions raised over BKB Transport winning Chinakuri coal mine tender despite debarment order",
+      "description": "Questions arise over BKB Transport’s Chinakuri mine tender win despite a two-year debarment by BCCL and subsequent court rulings.",
+      "url": "https://www.thehindu.com/news/national/west-bengal/questions-raised-over-bkb-transport-winning-chinakuri-coal-mine-tender-despite-debarment-order/article71836055.ece",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-19 17:26:06",
+      "image": "https://th-i.thgim.com/public/incoming/p3tlrl/article71836214.ece/alternates/FREE_1200/03_Chinakuri%20coal_LEAD.jpg"
+    },
     {
       "title": "CAG audit exposes contract failures in Assam projects, Brahmaputra bridge deal raises cost concerns",
       "description": "A CAG report has flagged serious lapses in project planning, tendering and contract management across Assam government departments, identifying unfruitful expenditure, excess payments and avoidable financial liabilities in major infrastructure and welfare projects",
@@ -8,46 +16,6 @@
       "source": "Krc Times",
       "publishedAt": "2026-12-19 16:39:50",
       "image": "https://www.krctimes.com/wp-content/uploads/2026/12/CAG.jpg"
-    },
-    {
-      "title": "Government of Bihar issue Tender for EoI to Develop Five Pilot Green Hydrogen demonstration projects Villages – EQ",
-      "description": "Summary: —- ### Basic Information | Item | Details | |—|—| | **Issuing Authority** | Bihar Renewable Energy Development Agency (BREDA) | | **Project Name** | Pilot Green Hydrogen Villages | | **Scale** | Up to 5 villages | | **Submission Deadline** | December 18, 2026 | | **Policy Basis** | Bihar Green Hydrogen Policy […]",
-      "url": "https://www.eqmagpro.com/government-of-bihar-issue-tender-for-eoi-to-develop-five-pilot-green-hydrogen-demonstration-projects-villages-eq/",
-      "source": "Eqmagpro",
-      "publishedAt": "2026-12-19 13:36:01",
-      "image": "https://www.eqmagpro.com/wp-content/uploads/2024/11/Government-of-Bihar-1.jpg"
-    },
-    {
-      "title": "Coal India issue Tender for EPC for grid-connected ground-mounted Solar Project in Uttar Pradesh – EQ",
-      "description": "Summary: —- ### Key Tender Information | Item | Details | |—|—| | **Tender Issuer** | Coal India Limited (CIL) | | **Project Location** | Jalaun Solar Park, Uttar Pradesh | | **Project Capacity** | 600 MW (AC), consisting of two 300 MW blocks | | **Tender Scope** | Turnkey EPC: design, engineering, procurement, supply, […]",
-      "url": "https://www.eqmagpro.com/coal-india-issue-tender-for-epc-for-grid-connected-ground-mounted-solar-project-in-uttar-pradesh-eq/",
-      "source": "Eqmagpro",
-      "publishedAt": "2026-12-19 13:23:23",
-      "image": "https://www.eqmagpro.com/wp-content/uploads/2024/12/Central_Coal_Limited_CCL.png"
-    },
-    {
-      "title": "REIL issue Tender for NIT for Selection of Training Partner for as Solar Entrepreneurs across Rural Rajasthan – EQ",
-      "description": "Summary: — ## 1. Business Objective & Strategic Context The tender seeks a **single training partner** to implement the Government of India’s “Solar Didi” initiative in Rajasthan. The core business purpose is to: – **Skill and empower 25,000 Self-Help Group (SHG) women** across **all districts of Rajasthan** to become solar entrepreneurs. – Build a rural […]",
-      "url": "https://www.eqmagpro.com/reil-issue-tender-for-nit-for-selection-of-training-partner-for-as-solar-entrepreneurs-across-rural-rajasthan-eq/",
-      "source": "Eqmagpro",
-      "publishedAt": "2026-12-19 13:11:10",
-      "image": "https://www.eqmagpro.com/wp-content/uploads/2020/09/REIL-Tender-For-Supply-Of-1-kWp-to-500-kWp-Grid-Connected-Roof-Top-and-Small-Solar-Power-Plant.jpg"
-    },
-    {
-      "title": "Bengaluru residents can now track civic projects on a map. Here’s how it works",
-      "description": "Bengaluru launches GBA Naksha, a GIS-based digital platform enabling residents to track civic projects, road repairs, public expenditure, and improve transparency and coordination among government agencies.",
-      "url": "https://www.financialexpress.com/business/infrastructure/gba-naksha-explained-how-bengalurus-new-gis-portal-will-track-road-works-and-public-money/4414830/",
-      "source": "Financial Express , Read To Lead",
-      "publishedAt": "2026-12-19 12:14:40",
-      "image": "https://images.financialexpressdigital.com/2026/12/Bengaluru_d8bbfb.jpg"
-    },
-    {
-      "title": "After paper leaks, now tender leaks: Congress slams UP govt",
-      "description": "New Delhi, Dec 19 (PTI) The Congress cited a CAG report on Saturday to allege large-scale irregularities in government contracts in Uttar Pradesh, saying after paper leaks, now there are “tender leaks” under the “double-engine” government. The opposition party also demanded an independent probe into the matter and strict action against those guilty. Congress general […]",
-      "url": "https://theprint.in/india/after-paper-leaks-now-tender-leaks-congress-slams-up-govt/3131259/",
-      "source": "Theprint Hindi",
-      "publishedAt": "2026-12-19 11:15:48",
-      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg"
     },
     {
       "title": "MSME Ministry Highlights Role in India's Poverty Reduction at Sashakt Udyam Event",
@@ -72,6 +40,38 @@
       "source": "The Times Of India",
       "publishedAt": "2026-12-19 00:19:00",
       "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136862800/136862800.jpg"
+    },
+    {
+      "title": "T.N. govt. rolls back offline tender option, mandates online bidding above ₹10 lakh",
+      "description": "Tamil Nadu mandates online tenders for procurements above ₹10 lakh, rolling back offline bids and tightening anti-corruption safeguards.",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-rolls-back-offline-tender-option-mandates-online-bidding-above-10-lakh/article71831825.ece",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-18 19:43:10",
+      "image": "https://www.thehindu.com/theme/images/amp-og-image.jpg"
+    },
+    {
+      "title": "'We Could Sense He Was Under Pressure': Colleagues Recall Dr Balaji Phalke's Final Days As ₹10 Crore Dialysis Tender Faces Scrutiny",
+      "description": "Colleagues of Dr Balaji Phalke recalled sensing pressure before his death in Nagpur. An FPJ ground report raised questions over MGM Hospital's ₹10 crore dialysis tender, with ₹7.99 crore reportedly paid before equipment arrived. Police are investigating alleged harassment and tender irregularities, while hospital officials defended the procurement process and documentation.",
+      "url": "https://www.freepressjournal.in/mumbai/we-could-sense-he-was-under-pressure-colleagues-recall-dr-balaji-phalkes-final-days-as-10-crore-dialysis-tender-faces-scrutiny",
+      "source": "The Free Press Journal",
+      "publishedAt": "2026-12-18 17:01:03",
+      "image": "https://media.assettype.com/freepressjournal/2026-12-18/d5djwhfy/Phalke.jpg"
+    },
+    {
+      "title": "Tamil Nadu mandates e-tendering via official portal for procurements above ₹10 lakh",
+      "description": "Tamil Nadu has made electronic tendering mandatory through its TN Tenders portal for all public procurements exceeding ₹10 lakh, including taxes and statutory dues. A December 17 government order also tightens compliance requirements to prevent authorities from splitting purchases to avoid open or online tendering.",
+      "url": "https://www.cnbctv18.com/india/tamil-nadu-mandates-e-tendering-via-official-portal-for-procurements-above-rs-10-lakh-20057290.htm",
+      "source": "Cnbctv18",
+      "publishedAt": "2026-12-18 15:13:39",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/prem-watsa-47-2026-12-0df4598aa021909f13b471c824ccb3bf.jpg"
+    },
+    {
+      "title": "TN mandates e-tendering via official portal for procurements above Rs 10 lakh",
+      "description": "Chennai, Dec 18 (PTI) The Tamil Nadu government has made electronic tendering mandatory through the official TN Tenders portal for",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/18/tn-mandates-e-tendering-via-official-portal-for-procurements-above-rs-10-lakh.html",
+      "source": "The Week",
+      "publishedAt": "2026-12-18 15:00:04",
+      "image": "https://img.theweek.in/content/dam/week/en/wire-updates/pti-preview-theweek.jpg"
     }
   ]
 }
