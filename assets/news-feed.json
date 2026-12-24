@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T06:15:16.056Z",
+  "updatedAt": "2026-12-24T14:04:50.128Z",
   "articles": [
+    {
+      "title": "Delhi: 2-minute turnouts, 300kmph fire tenders: CAG flags DFS data flaws",
+      "description": "The Comptroller and Auditor General (CAG) has questioned Delhi Fire Services’ (DFS) incident reporting data in an audit, noting unrealistic recorded speeds for fire engines that showed them travelling faster than trains, while also suggesting possible data manipulation in turnout times",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/delhi2minute-turnouts-300kmph-fire-tenders-cag-flags-dfs-data-flaws-101798049931803.html",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-24 02:03:20",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/The-findings-were-the-result-of-an-analysis-of-141_1798049927709_L0IE.jpg"
+    },
     {
       "title": "Tamil Nadu Medical Services Corporation floats tender for 25-year master plan for healthcare infrastructure",
       "description": "TNMSC invites bids for a 25-year master plan to upgrade 139 government hospitals across Tamil Nadu, detailing site-wise infrastructure, financing, and phased modernization.",
@@ -18,60 +26,12 @@
       "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/w4be6f/article71850043.ece/alternates/FREE_1200/Arappor%20Iyakkam.jpeg"
     },
     {
-      "title": "Thiruvananthapuram Outer Ring Road: NHAI extends bid deadline to January 13, Cabinet nod and land disputes cloud project",
-      "description": "Despite the tendering process moving ahead, the absence of final Union Cabinet approval and legal challenges over land acquisition and compensation have raised questions about the project's implementation timeline.",
-      "url": "https://www.livemint.com/industry/infrastructure/thiruvananthapuram-outer-ring-road-nhai-extends-bid-deadline-to-january-13-cabinet-nod-and-land-disputes-cloud-project-11798037097008.html",
-      "source": "Mint",
-      "publishedAt": "2026-12-23 15:51:58",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/Thiruvananthapuram_Outer_Ring_Road_1798037723515_e2kH_1798037730009_IELR_8d0e8f08-c09b-49cb-8b22-0cd73693e085_iFKZ.jpg"
-    },
-    {
-      "title": "SSS Defence Emerges As Lowest Bidder For Uttar Pradesh Police's 800 Submachine Gun Procurement",
-      "description": "Indian small-arms manufacturer SSS Defence has reportedly emerged as the lowest bidder (L1) in the Uttar Pradesh Police's procurement of 800 submachine guns (SMGs), marking a potentially significant development for the country's indigenous defence manufacturing sector. The procurement forms part of the Uttar Pradesh government's broader police modernisation initiative, aimed at replacing ageing",
-      "url": "https://www.indiandefensenews.in/2026/12/sss-defence-emerges-as-lowest-bidder.html",
-      "source": "Indiandefensenews",
-      "publishedAt": "2026-12-23 15:27:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglIegad0LIqCaVarzw25zEhsz8RrFy_STcNnF4SeAh9t-tBtGaGPTVhhf8VQZm1byclrAN74Fx4Vewm1WX9njLn75pNYSFrzVPKQthOltdiMVt38mDTFrmHt1E-bbXPhWF1GlGufoxc99C88Hnt-qtVcir7LnTM6VQLXYSg9xf9XXfLzVszvmMt6WpIlg/s72-c/SSS_Defence_Sub_Machine_Gun_SMG.jpg"
-    },
-    {
-      "title": "DVAC can't blindly endorse PWD findings, must probe tender graft charges: Madras High Court",
-      "description": "The Madras High Court has faulted the Directorate of Vigilance and Anti-Corruption (DVAC) for rejecting a corruption complaint against a tender award without independently examining the allegations, observing that the anti-graft agency cannot function as a mere forwarding agent for a report submitted by the Public Works Department (PWD).",
-      "url": "https://www.dtnext.in/news/tamilnadu/dvac-cant-blindly-endorse-pwd-findings-must-probe-tender-graft-charges-madras-high-court",
-      "source": "Dt Next",
-      "publishedAt": "2026-12-23 15:18:05",
-      "image": "https://media.assettype.com/dt-next/2026-07-21/y27c44k7/Untitled-design-35.jpg"
-    },
-    {
       "title": "Madhya Pradesh Ranks Sixth on Government e-Marketplace",
       "description": "Bhopal. According to official information received from the Ministry of Micro, Small and Medium Enterprises, Government of India, Micro, Small and Medium Enterprises -MSMEs in Madhya Pradesh are steadily growing in the areas of public procurement -GeM and digital commerce -ONDC. Madhya Pradesh has secured the sixth position across the country in terms of …",
       "url": "https://mppost.com/mpmsme-2/",
       "source": ": : Mppost-hindi News Portal : :",
       "publishedAt": "2026-12-23 07:33:25",
       "image": "https://mppost.com/wp-content/uploads/2026/12/Untitled-design-77.png"
-    },
-    {
-      "title": "GeM Aims for Deeper ERP Integration with Central Public Sector Units",
-      "description": "The Government e-Marketplace is deepening integration with CPSEs' ERP systems to streamline procurement and payment processes. This initiative aims to reduce manual work and improve digital capabilities under the new GeM 2.0 framework.",
-      "url": "https://newsable.asianetnews.com/business/gem-aims-for-deeper-erp-integration-with-central-public-sector-units-articleshow-lhgtetp",
-      "source": "Asianet Newsable",
-      "publishedAt": "2026-12-22 11:00:09",
-      "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-external,imgname-image-263f9ae7-b9c5-439f-bc46-c9d667660a64.jpg"
-    },
-    {
-      "title": "GeM looks to deepen ERP integration, streamline payments for 27 CPSEs",
-      "description": "GeM looks to deepen ERP integration, streamline payments for 27 CPSEs - Government e-Marketplace is looking to strengthen integration with the existing Enterprise Resource Planning systems of Central Public Sector Enterprises ... - Latest News. Find Breaking Headlines, Current and Latest business news at Lokmattimes.com",
-      "url": "https://www.lokmattimes.com/business/gem-looks-to-deepen-erp-integration-streamline-payments-for-27-cpses-a001-w01/",
-      "source": "Lokmat Times",
-      "publishedAt": "2026-12-22 10:31:36",
-      "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/686x514/ANI-20261222094937_202612.jpg"
-    },
-    {
-      "title": "Shiv Sena (UBT) targets Fadnavis govt over alleged tender and civic body scams",
-      "description": "In an editorial published in the party's mouthpiece, Saamana, the Thackeray camp described the state administration as the \"most infamous government in India\" over alleged corruption and sarcastically suggested conferring the title of \"Bhrashtachar Bhushan\" on it",
-      "url": "https://www.mid-day.com/mumbai/mumbai-news/article/bhrashtachar-bhushan-shiv-sena-ubt-targets-fadnavis-govt-over-alleged-tender-and-civic-scams-23665125",
-      "source": "Mid-day",
-      "publishedAt": "2026-12-22 07:03:05",
-      "image": "https://images.mid-day.com/images/images/2026/dec/UddhavThackerayUBTPTI_1797922224943_d.jpg"
     }
   ]
 }
